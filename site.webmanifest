@@ -1,0 +1,9 @@
+{
+  "name": "LearnDepth Hire",
+  "short_name": "LearnDepth Hire",
+  "description": "HR Mock Interviews & Interview Preparation Program.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#240A0C",
+  "theme_color": "#240A0C"
+}
